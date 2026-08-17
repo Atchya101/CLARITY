@@ -1,0 +1,304 @@
+{
+  "hemoglobin_out_of_range": {
+    "foods": [
+      "Red meat (beef, lamb)",
+      "Organ meats (liver, kidney)",
+      "Dark leafy greens (spinach, kale)",
+      "Legumes (lentils, chickpeas, kidney beans)",
+      "Fortified cereals and bread",
+      "Pumpkin seeds",
+      "Dark chocolate (70%+ cocoa)"
+    ],
+    "cautions": [
+      "Avoid drinking tea or coffee with meals as they can reduce iron absorption",
+      "Calcium-rich foods may reduce iron absorption when consumed together",
+      "Pair iron-rich foods with vitamin C sources (citrus, bell peppers) to enhance absorption"
+    ],
+    "context": "Hemoglobin carries oxygen in your blood. Low levels may indicate iron deficiency, which is one of the most common nutritional deficiencies.",
+    "vegetarian_alternatives": [
+      "Tofu and tempeh",
+      "Fortified plant milks",
+      "Quinoa",
+      "Dark leafy greens (spinach, kale)",
+      "Lentils and chickpeas"
+    ],
+    "vegan_alternatives": [
+      "Tofu and tempeh",
+      "Fortified plant milks",
+      "Quinoa",
+      "Dark leafy greens (spinach, kale)",
+      "Lentils and chickpeas",
+      "Fortified nutritional yeast"
+    ]
+  },
+  "hemoglobin_borderline": {
+    "foods": [
+      "Lean red meat",
+      "Dark leafy greens (spinach, kale)",
+      "Legumes (lentils, beans)",
+      "Fortified cereals",
+      "Nuts and seeds"
+    ],
+    "cautions": [
+      "Monitor intake of tannin-rich beverages (tea, coffee) around mealtimes",
+      "Consider pairing iron-rich foods with vitamin C sources"
+    ],
+    "context": "Your hemoglobin is near the lower boundary of the reference range. Maintaining adequate iron intake through diet may help support healthy levels."
+  },
+  "glucose_out_of_range": {
+    "foods": [
+      "Non-starchy vegetables (broccoli, leafy greens, peppers)",
+      "Whole grains (oats, quinoa, brown rice)",
+      "Legumes (lentils, black beans)",
+      "Nuts (almonds, walnuts)",
+      "Berries (blueberries, strawberries)",
+      "Fatty fish (salmon, sardines)"
+    ],
+    "cautions": [
+      "Limit refined carbohydrates and added sugars",
+      "Avoid sugary beverages including fruit juices",
+      "Be mindful of portion sizes with starchy foods",
+      "Avoid skipping meals as this can affect blood sugar stability"
+    ],
+    "context": "Glucose is your body's primary energy source. Elevated fasting glucose may indicate impaired glucose metabolism. Dietary modifications focusing on low-glycemic foods may help support healthy blood sugar levels."
+  },
+  "glucose_borderline": {
+    "foods": [
+      "Whole grains (oats, quinoa, brown rice)",
+      "Non-starchy vegetables",
+      "Legumes",
+      "Nuts and seeds",
+      "Berries"
+    ],
+    "cautions": [
+      "Reduce intake of refined carbohydrates",
+      "Limit added sugars and sugary drinks",
+      "Consider consistent meal timing"
+    ],
+    "context": "Your glucose is near the upper boundary of the reference range. Focusing on low-glycemic, fiber-rich foods may help support healthy blood sugar levels."
+  },
+  "vitamin_d_out_of_range": {
+    "foods": [
+      "Fatty fish (salmon, mackerel, sardines, tuna)",
+      "Cod liver oil",
+      "Egg yolks",
+      "Fortified milk and dairy products",
+      "Fortified orange juice",
+      "Fortified cereals",
+      "UV-exposed mushrooms"
+    ],
+    "cautions": [
+      "Dietary sources alone may not be sufficient to correct a significant deficiency",
+      "Safe sun exposure (10–15 minutes several times per week) may help vitamin D synthesis",
+      "Discuss supplementation with your healthcare provider before starting any supplements"
+    ],
+    "context": "Vitamin D supports bone health, immune function, and calcium absorption. Low levels are common, especially in regions with limited sunlight exposure.",
+    "vegetarian_alternatives": [
+      "Egg yolks",
+      "Fortified milk and dairy products",
+      "UV-exposed mushrooms",
+      "Fortified cereals"
+    ],
+    "vegan_alternatives": [
+      "UV-exposed mushrooms",
+      "Fortified plant milks (soy, almond, oat)",
+      "Fortified orange juice",
+      "Fortified cereals"
+    ]
+  },
+  "vitamin_d_borderline": {
+    "foods": [
+      "Fatty fish (salmon, sardines)",
+      "Fortified milk or plant milks",
+      "Egg yolks",
+      "Fortified cereals",
+      "UV-exposed mushrooms"
+    ],
+    "cautions": [
+      "Moderate sun exposure may help maintain levels",
+      "Discuss with your healthcare provider if levels do not improve"
+    ],
+    "context": "Your vitamin D is near the lower boundary of the reference range. Increasing dietary intake and safe sun exposure may help maintain adequate levels."
+  },
+  "ldl_cholesterol_out_of_range": {
+    "foods": [
+      "Oats and oat bran",
+      "Barley and other whole grains",
+      "Beans and lentils",
+      "Nuts (almonds, walnuts)",
+      "Fatty fish (salmon, mackerel)",
+      "Avocados",
+      "Olive oil",
+      "Fruits high in pectin (apples, grapes, citrus)"
+    ],
+    "cautions": [
+      "Limit saturated fat from red meat and full-fat dairy",
+      "Avoid trans fats found in some processed and fried foods",
+      "Reduce intake of refined carbohydrates and added sugars",
+      "Maintain a healthy weight as part of overall cardiovascular health"
+    ],
+    "context": "LDL cholesterol is often referred to as 'bad' cholesterol. Elevated levels may be associated with increased cardiovascular risk. Dietary changes emphasizing soluble fiber and healthy fats may help support healthier levels.",
+    "vegetarian_alternatives": [
+      "Oats and oat bran",
+      "Nuts (almonds, walnuts)",
+      "Avocados",
+      "Olive oil",
+      "Beans and lentils",
+      "Soy products (tofu, tempeh)"
+    ],
+    "vegan_alternatives": [
+      "Oats and oat bran",
+      "Nuts (almonds, walnuts)",
+      "Avocados",
+      "Olive oil",
+      "Beans and lentils",
+      "Soy products (tofu, tempeh)",
+      "Ground flaxseed"
+    ]
+  },
+  "ldl_cholesterol_borderline": {
+    "foods": [
+      "Oats and whole grains",
+      "Nuts (almonds, walnuts)",
+      "Olive oil",
+      "Avocados",
+      "Beans and lentils"
+    ],
+    "cautions": [
+      "Be mindful of saturated fat intake",
+      "Limit processed and fried foods"
+    ],
+    "context": "Your LDL cholesterol is near the upper boundary of the reference range. Incorporating more soluble fiber and healthy fats may help support healthier levels."
+  },
+  "hdl_cholesterol_out_of_range": {
+    "foods": [
+      "Fatty fish (salmon, mackerel, sardines)",
+      "Olive oil and other monounsaturated fats",
+      "Nuts (almonds, walnuts, pistachios)",
+      "Avocados",
+      "Chia seeds and flaxseeds",
+      "Whole grains"
+    ],
+    "cautions": [
+      "Regular physical activity may help raise HDL levels",
+      "Avoid trans fats which can lower HDL",
+      "Limit refined carbohydrates and added sugars",
+      "If you smoke, consider a cessation plan with your healthcare provider"
+    ],
+    "context": "HDL cholesterol is often referred to as 'good' cholesterol. It helps remove other forms of cholesterol from your bloodstream. Low levels may be associated with increased cardiovascular risk."
+  },
+  "iron_out_of_range": {
+    "foods": [
+      "Red meat (beef, lamb)",
+      "Organ meats (liver)",
+      "Shellfish (oysters, clams)",
+      "Dark leafy greens (spinach, kale)",
+      "Legumes (lentils, chickpeas)",
+      "Pumpkin seeds",
+      "Fortified cereals"
+    ],
+    "cautions": [
+      "Pair iron-rich foods with vitamin C sources to enhance absorption",
+      "Avoid tea or coffee with meals as they can inhibit iron absorption",
+      "Calcium supplements may reduce iron absorption when taken together"
+    ],
+    "context": "Iron is essential for oxygen transport in the blood. Low iron can lead to fatigue and reduced physical performance.",
+    "vegetarian_alternatives": [
+      "Dark leafy greens",
+      "Legumes (lentils, chickpeas)",
+      "Tofu and tempeh",
+      "Fortified cereals",
+      "Pumpkin seeds"
+    ],
+    "vegan_alternatives": [
+      "Dark leafy greens",
+      "Legumes (lentils, chickpeas)",
+      "Tofu and tempeh",
+      "Fortified cereals",
+      "Pumpkin seeds",
+      "Dried apricots"
+    ]
+  },
+  "tsh_out_of_range": {
+    "foods": [
+      "Iodine-containing foods (seaweed, iodized salt, dairy)",
+      "Selenium-rich foods (Brazil nuts, sunflower seeds, fish)",
+      "Zinc-rich foods (oysters, beef, pumpkin seeds)",
+      "Whole grains"
+    ],
+    "cautions": [
+      "Excessive iodine intake can worsen some thyroid conditions — moderation is key",
+      "Cruciferous vegetables (broccoli, cauliflower, cabbage) may affect thyroid function when consumed in very large amounts",
+      "Soy products may interfere with thyroid hormone absorption in some cases",
+      "Discuss any dietary changes with your healthcare provider, especially if you are taking thyroid medication"
+    ],
+    "context": "TSH (Thyroid Stimulating Hormone) helps regulate metabolism. Abnormal levels may indicate thyroid dysfunction. Dietary support should be discussed with your healthcare provider."
+  },
+  "tsh_borderline": {
+    "foods": [
+      "Iodine-containing foods (seaweed, iodized salt, dairy)",
+      "Selenium-rich foods (Brazil nuts, sunflower seeds)",
+      "Zinc-rich foods (pumpkin seeds)"
+    ],
+    "cautions": [
+      "Avoid excessive iodine supplementation without medical guidance",
+      "Monitor cruciferous vegetable intake if thyroid concerns exist"
+    ],
+    "context": "Your TSH is near the boundary of the reference range. Adequate iodine, selenium, and zinc intake may help support healthy thyroid function."
+  },
+  "calcium_out_of_range": {
+    "foods": [
+      "Dairy products (milk, yogurt, cheese)",
+      "Fortified plant milks",
+      "Dark leafy greens (kale, bok choy, collard greens)",
+      "Canned sardines or salmon with bones",
+      "Tofu prepared with calcium",
+      "Fortified orange juice"
+    ],
+    "cautions": [
+      "Very high calcium intake from supplements may increase kidney stone risk",
+      "Adequate vitamin D is needed for calcium absorption",
+      "Oxalate-rich foods (spinach, rhubarb) may reduce calcium absorption"
+    ],
+    "context": "Calcium is essential for bone health, muscle function, and nerve signaling. Abnormal levels should be evaluated by a healthcare provider.",
+    "vegan_alternatives": [
+      "Fortified plant milks (soy, almond, oat)",
+      "Dark leafy greens (kale, bok choy)",
+      "Tofu prepared with calcium sulfate",
+      "Fortified orange juice",
+      "Almonds",
+      "Chia seeds"
+    ]
+  },
+  "calcium_borderline": {
+    "foods": [
+      "Dairy products (milk, yogurt)",
+      "Fortified plant milks",
+      "Dark leafy greens (kale, bok choy)",
+      "Almonds"
+    ],
+    "cautions": [
+      "Ensure adequate vitamin D for proper calcium absorption",
+      "Balance calcium intake throughout the day"
+    ],
+    "context": "Your calcium is near the boundary of the reference range. Maintaining adequate dietary calcium and vitamin D intake may help support healthy levels."
+  },
+  "creatinine_out_of_range": {
+    "foods": [],
+    "cautions": [
+      "Elevated creatinine may indicate kidney function concerns",
+      "Dietary modifications for kidney-related markers require professional guidance",
+      "Do not make significant dietary changes without consulting a healthcare provider"
+    ],
+    "context": "Creatinine is a waste product filtered by the kidneys. Abnormal levels may warrant further evaluation of kidney function. This marker triggers a safety guardrail — dietary guidance requires professional consultation."
+  },
+  "egfr_out_of_range": {
+    "foods": [],
+    "cautions": [
+      "Abnormal eGFR may indicate reduced kidney function",
+      "Dietary modifications should be guided by a healthcare professional",
+      "Protein, sodium, potassium, and phosphorus intake may need to be adjusted under medical supervision"
+    ],
+    "context": "eGFR estimates how well your kidneys filter waste. Low values may indicate impaired kidney function. This marker triggers a safety guardrail — dietary guidance requires professional consultation."
+  }
+}
